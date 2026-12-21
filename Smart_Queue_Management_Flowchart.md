@@ -1,0 +1,16 @@
+flowchart TD
+    A([Start]) --> B[Patient Registration / Login]
+    B --> C[Select Department]
+    C --> D[Select Doctor]
+    D --> E[Book Appointment]
+    E --> F[Generate Digital Token]
+    F --> G[Queue Management System]
+    G --> H[Check Doctor Availability]
+    H --> I[Check Emergency Priority]
+    I --> J[Estimate Waiting Time]
+    J --> K[Display Live Queue Status]
+    K --> L[Doctor Dashboard]
+    L --> M[Call Next Patient]
+    M --> N[Update Consultation Status]
+    N --> O[Admin Monitors Patient Flow]
+    O --> P([End])
